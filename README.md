@@ -2,6 +2,8 @@
 
 Interactive Firefox iOS onboarding prototype built with React and Vite (prototyped using Claude).
 
+https://github.com/user-attachments/assets/af4215bb-35c7-4e40-8b32-64261eb5475e
+
 ## What It Includes
 
 - Intro tour screen
